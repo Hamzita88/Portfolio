@@ -5,7 +5,7 @@
 
 > **Del Mundo Empresarial al Desarrollo Web** - Portfolio profesional de Hamza Laouzi, Desarrollador Web Full Stack con experiencia en ventas B2B.
 
-🔗 **[Ver Portfolio en Vivo](https://hamzalaouzi.netlify.app)** | 📧 **[Contacto](mailto:hamzita88@gmail.com)** | 💼 **[LinkedIn](https://linkedin.com/in/hamza-laouzi)**
+🔗 **[Ver Portfolio en Vivo](https://hamzadevloper.netlify.app/projects.html)** | 📧 **[Contacto](mailto:hamzita88@gmail.com)** | 💼 **[LinkedIn](https://linkedin.com/in/hamza-laouzi)**
 
 ---
 
@@ -274,7 +274,7 @@ Aunque este es un portfolio personal, agradezco cualquier sugerencia o feedback.
 - 📧 Email: [hamzita88@gmail.com](mailto:hamzita88@gmail.com)
 - 💼 LinkedIn: [linkedin.com/in/hamza-laouzi](https://linkedin.com/in/hamza-laouzi)
 - 🐙 GitHub: [github.com/Hamzita88](https://github.com/Hamzita88)
-- 🌐 Portfolio: [hamzalaouzi.netlify.app](https://hamzalaouzi.netlify.app)
+- 🌐 Portfolio: [hamzadevloper.netlify.app](https://hamzadevloper.netlify.app/projects.html)
 
 ---
 
